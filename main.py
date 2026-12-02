@@ -1,27 +1,26 @@
 #!/usr/bin/env python3
-"""make.fun banana cake entry: write the one-pound banana cake recipe.
+"""make.fun entry: One-Pound Banana Cake.
 
-Pure Python 3 standard library. Writes the recipe text to
-$MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt).
-Deterministic: the text is fixed, no input, no network, no randomness.
+Pure Python 3 standard library. No input, no network, no randomness.
+Writes the recipe to $MAKEFUN_OUTPUT_DIR/entry.txt (default /output).
 """
 
 import os
 
-# The recipe text itself lives in RECIPE, filled in below.
+# The recipe text; filled in section by section below.
 RECIPE = """One-Pound Banana Cake
 
-1 lb (454g) plain flour, 1 lb (454g) butter, 1 lb (454g) sugar, 1 lb (454g) eggs, 1 lb (454g) very ripe bananas.
+Ingredients: 1 lb (454g) plain flour, 1 lb (454g) butter, 1 lb (454g) sugar, 1 lb (454g) eggs, 1 lb (454g) very ripe bananas.
 
-Heat oven to 175°C (350°F). Grease a 23cm loaf tin and line it. Beat the soft butter with the sugar for 3 minutes until pale and fluffy. Beat in the eggs one at a time. Mash the bananas with a fork and stir them in. Fold in the flour gently until just combined, then spoon into the tin.
+Heat the oven to 175°C (350°F) and grease a 23cm loaf tin. Beat the butter and sugar for 3 minutes until pale and fluffy. Add the eggs one at a time, beating after each. Mash the bananas and stir them in, then fold in the flour gently until just combined. Spoon the batter into the tin.
 
-Bake 55-60 minutes at 175°C (350°F) until a skewer comes out clean and the top springs back when pressed. Cool 10 minutes in the tin, then turn out onto a rack.
+Bake for 55-60 minutes, until a skewer comes out clean and the top springs back when pressed. Leave it in the tin for 10 minutes, then turn it out onto a wire rack.
 
-Serve warm: a moist golden crumb with a deep banana aroma.
+Serve warm: a moist golden crumb and a rich banana aroma in every slice.
 
-Variations: fold in 100g dark chocolate chips; or swap half the flour for wholemeal and add a pinch of cinnamon.
+Variations: stir in dark chocolate chips; or swap half the flour for wholemeal and add cinnamon.
 
-Tips: use black-spotted bananas for a moist crumb and a banana flavour that comes through; cream butter and sugar fully so the cake rises evenly; stop folding the moment the flour disappears, or the crumb turns tough.
+Tips: use black-spotted bananas for a moist crumb and banana flavour that comes through; cream butter and sugar fully for an even rise; stop folding once the flour is gone, or the crumb turns tough.
 """
 
 
